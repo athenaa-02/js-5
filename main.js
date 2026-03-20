@@ -123,3 +123,36 @@ console.log(userName.split(' '))
 
 
 
+
+let user = 'taso'
+let age = 29
+
+
+console.log(`hi, ${user} , you are ${age} years`)
+
+
+//split method
+
+let someText = 'my name is natia'
+
+let array = someText.split('n')
+
+console.log(array)
+
+
+
+
+
+
+
+
+
+let userName1 = 'natia'
+
+// i am natia, but this name might change
+
+
+
+let yourText = 'some kind of text'
+
+console.log(yourText.split('e'))
